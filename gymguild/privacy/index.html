@@ -54,7 +54,7 @@
 <div class="wrap">
 <a class="back" href="/gymguild">&larr; GymGuild</a>
 <h1>Privacy policy</h1>
-<p class="sub">Last updated 11 November 2026. GymGuild is published by The Ingredient List, Bengaluru.</p>
+<p class="sub">Last updated 19 December 2026. GymGuild is published by The Ingredient List, Bengaluru.</p>
 
 <h2>In short</h2>
 <p>GymGuild stores some of your data on our server so that your guild can see your training. We don’t show ads, we don’t use analytics or tracking tools, and we never sell your data. You don’t need an email address or phone number to use the app. It creates an anonymous account for you the first time you open it.</p>
@@ -64,7 +64,7 @@
   <li><b>Your display name and city.</b> Other members of your guilds can see them.</li>
   <li><b>Your sessions:</b> the activity, when it started, how long it lasted, the distance, any lifts you logged, and how the session was verified. Your guildmates see the activity, the time and the points it earned. They only see your distance if you turn on “Show session details to guildmates” in your profile.</li>
   <li><b>Your guilds, kudos, challenges, and any blocks or reports you make.</b></li>
-  <li><b>Your gym, if you set one:</b> its name and the spot you saved on the map. We never store a record of where you go.</li>
+  <li><b>Your gym, if you set one:</b> we send its name and saved coordinates to Supabase to register your home gym and look up gyms nearby.</li>
   <li><b>Your bodyweight and ranking standard, if you add them.</b> Only you can see these. We use them to work out your lift ranks.</li>
 </ul>
 <p>Our server is run by Supabase in Mumbai, India. Everything sent between the app and the server is encrypted.</p>
@@ -73,12 +73,12 @@
 <ul>
   <li><b>Photos</b> you add to a session.</li>
   <li><b>The camera image.</b> During a camera check, the app looks at each frame on your phone to count your reps and then discards it. No video or photo is saved or sent. Only the result is kept: the exercise, the number of reps and how long it took.</li>
-  <li><b>Your location.</b> During a live session the phone checks whether you are at your saved gym. Only the result, the number of minutes you spent inside, is sent.</li>
+  <li><b>Your location.</b> Where location access is available, the live gym check compares your position with the saved gym on your device. The session record can include your gym ID and minutes inside the gym.</li>
 </ul>
 
 <h2>Permissions the app asks for</h2>
 <ul>
-  <li><b>Location:</b> only if you set a gym, and only while a live session is running.</li>
+  <li><b>Location:</b> the web version can ask for your position when you set a gym or start a gym check. The current Android manifest does not request location permission.</li>
   <li><b>Camera:</b> only when you start a camera check.</li>
   <li><b>Notifications:</b> for your live session timer and for alerts about records and challenges.</li>
 </ul>
